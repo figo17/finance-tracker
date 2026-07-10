@@ -31,3 +31,9 @@ export default function RootLayout({
     </html>
   );
 }
+export const metadata: Metadata = {
+  title: "Finance Tracker",
+  description: "Pencatatan keuangan sehari-hari",
+  manifest: "/manifest.json",
+  themeColor: "#2563eb",
+};
